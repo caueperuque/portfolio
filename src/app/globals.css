@@ -40,6 +40,10 @@
 html {
   scroll-behavior: smooth;
   scroll-padding-top: 5rem;
+  /* Sem o efeito elástico no topo e no fim da página, que arrastava o cabeçalho junto. */
+  overscroll-behavior-y: none;
+  /* Se o navegador ainda mostrar a área além da página, ela tem a mesma cor do fundo. */
+  background: var(--page);
 }
 
 body {
