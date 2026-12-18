@@ -33,7 +33,7 @@ export default function Home() {
           </h2>
           <div className="grid gap-3 sm:gap-5 md:grid-cols-2">
             {projects.map((project, index) => (
-              <ProjectTile key={project.slug} project={project} featured={index === 0 || index === projects.length - 1}
+              <ProjectTile key={project.slug} project={project} featured={index === 0 || index === projects.length - 1 || project.featured}
                 priority={index === 0} />
             ))}
           </div>

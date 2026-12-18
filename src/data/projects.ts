@@ -15,6 +15,8 @@ export type Project = {
   coverMobile?: string;
   gallery?: { src: string; alt: string }[];
   coverAlt: string;
+  /** Ocupa a largura toda na grade da página inicial (além do primeiro e do último). */
+  featured?: boolean;
 };
 
 export const projects: Project[] = [
@@ -127,6 +129,39 @@ export const projects: Project[] = [
     ],
   },
   {
+    slug: "site-escola-montessoriana",
+    title: "Site institucional para escola montessoriana",
+    kind: "Site institucional",
+    origin: "Demonstração",
+    featured: true,
+    summary: "Método, turmas e rotina explicados para os pais, com agendamento de visita pelo WhatsApp.",
+    goal: "Uma página para a escola apresentar o método Montessori a famílias que ainda não o conhecem e transformar o interesse em uma visita marcada. É um site demonstrativo, com uma escola fictícia, que você pode abrir e testar.",
+    delivered: [
+      "Método explicado em linguagem simples e turmas mostradas numa régua de idades",
+      "Rotina do dia com a opção de ver meio período ou integral",
+      "Agendamento de visita: a família preenche nome, idade da criança e período, e a mensagem sai pronta no WhatsApp da escola",
+      "Ilustrações próprias dos materiais Montessori no lugar das fotos, que a escola troca pelas dela",
+      "Feito primeiro para o celular, com tema claro e escuro e revisão de acessibilidade",
+      "Lighthouse no celular: 100 em acessibilidade, boas práticas e SEO",
+    ],
+    stack: ["Next.js", "React", "TypeScript", "Tailwind CSS", "React Hook Form"],
+    url: "https://escola.bmsoftwares.com.br",
+    urlLabel: "Abrir a demonstração",
+    cover: "/projetos/escola-capa.jpg",
+    coverMobile: "/projetos/escola-capa-celular.jpg",
+    coverAlt: "Abertura do site da escola, com a chamada principal e a ilustração da torre rosa e das barras numéricas",
+    gallery: [
+      {
+        src: "/projetos/escola-celular.jpg",
+        alt: "Quatro telas no celular: o método, a régua de idades das turmas no tema escuro, a rotina do dia e a confirmação do agendamento",
+      },
+      {
+        src: "/projetos/escola-turmas.jpg",
+        alt: "Seção de turmas no computador, com a régua de idades e as três turmas lado a lado",
+      },
+    ],
+  },
+  {
     slug: "site-psicologa",
     title: "Site para psicóloga e psicanalista",
     kind: "Landing page",
@@ -154,6 +189,7 @@ export const projects: Project[] = [
     delivered: [
       "Itens organizados por categoria, com foto, descrição e preço",
       "Busca e navegação rápida entre as seções",
+      "Layout próprio para o computador, com os itens em grade e largura máxima",
       "Indicação de aberto ou fechado conforme o horário",
       "Atalhos para atendimento, redes sociais e localização",
     ],
@@ -161,7 +197,8 @@ export const projects: Project[] = [
     url: "https://cardapio-cantinho-da-tilapia.vercel.app",
     urlLabel: "Abrir o cardápio",
     cover: "/projetos/cantinho-da-tilapia.jpg",
-    coverAlt: "Cardápio com as categorias no topo e a lista de porções com fotos e preços",
+    coverMobile: "/projetos/cantinho-da-tilapia-capa-celular.jpg",
+    coverAlt: "Cardápio no computador, com o aviso de aberto, as categorias e as porções em grade de três colunas, com fotos e preços",
   },
   {
     slug: "casa-di-napoli",
