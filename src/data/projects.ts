@@ -134,11 +134,12 @@ export const projects: Project[] = [
     kind: "Site institucional",
     origin: "Demonstração",
     featured: true,
-    summary: "Método, turmas e rotina explicados para os pais, com agendamento de visita pelo WhatsApp.",
+    summary: "Método, ambientes e rotina explicados para os pais, com o ambiente da criança pela data de nascimento e visita agendada pelo WhatsApp.",
     goal: "Uma página para a escola apresentar o método Montessori a famílias que ainda não o conhecem e transformar o interesse em uma visita marcada. É um site demonstrativo, com uma escola fictícia, que você pode abrir e testar.",
     delivered: [
       "Método explicado em linguagem simples e os quatro ambientes, dos primeiros meses aos 9 anos, mostrados numa régua de idades",
-      "Rotina do dia com a opção de ver meio período ou integral",
+      "Descubra o ambiente: pela data de nascimento, a família vê em qual ambiente a criança entra no próximo ano e já agenda a visita",
+      "Rotina do dia com a opção de ver meio período ou integral e uma seção sobre a participação da família",
       "Agendamento de visita: a família preenche nome, idade da criança e período, e a mensagem sai pronta no WhatsApp da escola",
       "Ilustrações próprias dos materiais Montessori no lugar das fotos, que a escola troca pelas dela",
       "Feito primeiro para o celular, com tema claro e escuro e revisão de acessibilidade",
@@ -153,7 +154,7 @@ export const projects: Project[] = [
     gallery: [
       {
         src: "/projetos/escola-celular.jpg",
-        alt: "Quatro telas no celular: o método, a régua de idades dos ambientes no tema escuro, a rotina do dia e a confirmação do agendamento",
+        alt: "Quatro telas no celular: a régua de idades dos ambientes no tema escuro, o resultado do descubra o ambiente, a rotina do dia e a confirmação do agendamento",
       },
       {
         src: "/projetos/escola-turmas.jpg",
