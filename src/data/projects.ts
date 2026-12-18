@@ -11,6 +11,8 @@ export type Project = {
   url: string;
   urlLabel: string;
   cover: string;
+  /** Recorte para celular (726 × 738), quando o print de desktop fica ilegível reduzido. */
+  coverMobile?: string;
   gallery?: { src: string; alt: string }[];
   coverAlt: string;
 };
@@ -74,12 +76,13 @@ export const projects: Project[] = [
       "Versão só para consulta, para casas que já trabalham com comanda ou garçom",
       "Painel do restaurante: cadastro com foto, preço e item em falta, sem depender do desenvolvedor",
       "Cartões de QR prontos para imprimir e colocar nas mesas",
-      "Acessibilidade 100 e desempenho acima de 95 no Lighthouse, em celular",
+      "Ajustes de acessibilidade e desempenho guiados pelo Lighthouse, com foco no celular",
     ],
     stack: ["Next.js", "React", "TypeScript", "Tailwind CSS", "React Hook Form"],
     url: "https://cardapio.bmsoftwares.com.br",
     urlLabel: "Abrir a demonstração",
     cover: "/projetos/cardapio-capa.jpg",
+    coverMobile: "/projetos/cardapio-capa-celular.jpg",
     coverAlt: "Cardápio no computador, com os pratos em duas colunas e o pedido montado na lateral",
     gallery: [
       {
@@ -104,12 +107,13 @@ export const projects: Project[] = [
       "Sacola com várias peças e mensagem pronta para o WhatsApp da loja",
       "Painel do lojista: cadastro com foto, preço, cores, tamanhos e peça esgotada",
       "Feito primeiro para o celular e testado em aparelho, com tema claro e escuro",
-      "Acessibilidade 100 e desempenho acima de 95 no Lighthouse, em celular",
+      "Ajustes de acessibilidade e desempenho guiados pelo Lighthouse, com foco no celular",
     ],
     stack: ["Next.js", "React", "TypeScript", "Tailwind CSS", "React Hook Form"],
     url: "https://catalogo.bmsoftwares.com.br",
     urlLabel: "Abrir a demonstração",
     cover: "/projetos/catalogo-capa.jpg",
+    coverMobile: "/projetos/catalogo-capa-celular.jpg",
     coverAlt: "Catálogo no computador, com as peças em grade, filtros por categoria e busca",
     gallery: [
       {

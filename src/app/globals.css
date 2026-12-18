@@ -70,7 +70,8 @@ body {
 :focus-visible {
   outline: 2px solid var(--accent);
   outline-offset: 3px;
-  border-radius: 6px;
+  /* Sem border-radius aqui: o contorno acompanha o raio do próprio elemento
+     (cartão de 28 px, botão redondo). Mudar o raio no foco deformava os dois. */
 }
 
 @media (prefers-reduced-motion: reduce) {

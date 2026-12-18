@@ -12,9 +12,12 @@ export const WhatsAppLink = ({ variant = "button", className = "" }: Props) =>
       rel="noopener noreferrer"
       aria-label="Chamar no WhatsApp"
       title="Chamar no WhatsApp"
-      className={`flex size-9 items-center justify-center rounded-full bg-accent text-accent-ink transition-opacity hover:opacity-85 ${className}`}
+      className={`group/wa flex size-11 items-center justify-center rounded-full ${className}`}
     >
-      <FaWhatsapp aria-hidden className="size-5" />
+      {/* Área de toque de 44 px; o círculo visível continua com 36 px. */}
+      <span className="flex size-9 items-center justify-center rounded-full bg-accent text-accent-ink transition-opacity group-hover/wa:opacity-85">
+        <FaWhatsapp aria-hidden className="size-5" />
+      </span>
     </a>
   ) : (
     <a

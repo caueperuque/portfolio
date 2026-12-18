@@ -21,7 +21,7 @@ export const ThemeToggle = () => {
       type="button"
       onClick={() => setTheme(isDark ? "light" : "dark")}
       aria-label={isDark ? "Usar tema claro" : "Usar tema escuro"}
-      className="flex size-9 cursor-pointer items-center justify-center rounded-full text-ink-soft transition-colors hover:bg-surface hover:text-ink"
+      className="flex size-11 cursor-pointer items-center justify-center rounded-full text-ink-soft transition-colors hover:bg-surface hover:text-ink"
     >
       {isDark ? <Sun className="size-[18px]" /> : <Moon className="size-[18px]" />}
     </button>

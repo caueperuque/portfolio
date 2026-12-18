@@ -19,9 +19,9 @@ export default function Home() {
             Cinco anos construindo interfaces em React e Next.js. Hoje atendo pequenos negócios que
             precisam de um site que venda ou de um sistema que organize a rotina.
           </p>
-          <div className="mt-9 flex flex-wrap items-center justify-center gap-x-7 gap-y-4">
+          <div className="mt-9 flex flex-wrap items-center justify-center gap-x-7 gap-y-2">
             <WhatsAppLink />
-            <a href="#projetos" className="text-[17px] font-medium text-accent underline-offset-4 hover:underline">
+            <a href="#projetos" className="inline-flex min-h-11 items-center text-[17px] font-medium text-accent underline-offset-4 hover:underline">
               Ver projetos
             </a>
           </div>

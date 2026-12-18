@@ -1,6 +1,6 @@
-import Image from "next/image";
 import Link from "next/link";
 import type { Project } from "@/data/projects";
+import { CoverImage } from "./cover-image";
 
 type Props = { project: Project; featured?: boolean; priority?: boolean };
 
@@ -26,14 +26,11 @@ export const ProjectTile = ({ project, featured = false, priority = false }: Pro
       </p>
     </div>
     <div className={`mt-auto px-5 pt-9 sm:px-10 ${featured ? "md:px-20" : ""}`}>
-      <Image
-        src={project.cover}
-        alt={project.coverAlt}
-        width={1436}
-        height={808}
+      <CoverImage
+        project={project}
         priority={priority}
         sizes={featured ? "(min-width: 1080px) 880px, 92vw" : "(min-width: 768px) 440px, 92vw"}
-        className="w-full rounded-t-xl border border-b-0 border-line/70 shadow-[0_-8px_40px_rgba(0,0,0,0.08)] transition-transform duration-500 ease-out group-hover:-translate-y-1.5"
+        className="w-full rounded-t-xl border border-b-0 border-line/70 shadow-[0_-8px_40px_rgba(0,0,0,0.08)] transition-transform duration-500 ease-out group-hover:-translate-y-1.5 dark:brightness-[0.88]"
       />
     </div>
   </Link>

@@ -3,6 +3,7 @@ import Image from "next/image";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { Contact } from "@/components/contact";
+import { CoverImage } from "@/components/cover-image";
 import { getProject, projects } from "@/data/projects";
 
 type Props = { params: Promise<{ slug: string }> };
@@ -50,14 +51,11 @@ export default async function ProjectPage({ params }: Props) {
 
           <div className="mx-auto max-w-[1080px] px-3 sm:px-8">
             <div className="rounded-[28px] bg-surface p-3 sm:p-10">
-              <Image
-                src={project.cover}
-                alt={project.coverAlt}
-                width={1436}
-                height={808}
+              <CoverImage
+                project={project}
                 priority
                 sizes="(min-width: 1080px) 936px, 94vw"
-                className="w-full rounded-xl border border-line/70"
+                className="w-full rounded-xl border border-line/70 dark:brightness-[0.88]"
               />
             </div>
           </div>
@@ -95,7 +93,7 @@ export default async function ProjectPage({ params }: Props) {
                     width={1440}
                     height={810}
                     sizes="(min-width: 1080px) 936px, 94vw"
-                    className="w-full rounded-xl border border-line/70"
+                    className="w-full rounded-xl border border-line/70 dark:brightness-[0.88]"
                   />
                 </div>
               ))}
@@ -104,11 +102,11 @@ export default async function ProjectPage({ params }: Props) {
         </article>
 
         <nav aria-label="Outros projetos" className="border-t border-line/70">
-          <div className="mx-auto flex max-w-[1080px] flex-wrap items-baseline justify-between gap-4 px-5 py-10 sm:px-8">
-            <Link href="/#projetos" className="text-[17px] font-medium text-accent underline-offset-4 hover:underline">
+          <div className="mx-auto flex max-w-[1080px] flex-wrap items-center justify-between gap-x-4 gap-y-1 px-5 py-10 sm:px-8">
+            <Link href="/#projetos" className="inline-flex min-h-11 items-center text-[17px] font-medium text-accent underline-offset-4 hover:underline">
               Todos os projetos
             </Link>
-            <Link href={`/projetos/${next.slug}`} className="text-right text-[17px] text-ink-soft transition-colors hover:text-ink">
+            <Link href={`/projetos/${next.slug}`} className="py-2.5 text-right text-[17px] text-ink-soft transition-colors hover:text-ink">
               Próximo: <span className="font-medium text-ink">{next.title}</span>
             </Link>
           </div>
