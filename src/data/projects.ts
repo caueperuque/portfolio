@@ -137,7 +137,7 @@ export const projects: Project[] = [
     summary: "Método, turmas e rotina explicados para os pais, com agendamento de visita pelo WhatsApp.",
     goal: "Uma página para a escola apresentar o método Montessori a famílias que ainda não o conhecem e transformar o interesse em uma visita marcada. É um site demonstrativo, com uma escola fictícia, que você pode abrir e testar.",
     delivered: [
-      "Método explicado em linguagem simples e turmas mostradas numa régua de idades",
+      "Método explicado em linguagem simples e os quatro ambientes, dos primeiros meses aos 9 anos, mostrados numa régua de idades",
       "Rotina do dia com a opção de ver meio período ou integral",
       "Agendamento de visita: a família preenche nome, idade da criança e período, e a mensagem sai pronta no WhatsApp da escola",
       "Ilustrações próprias dos materiais Montessori no lugar das fotos, que a escola troca pelas dela",
@@ -153,11 +153,11 @@ export const projects: Project[] = [
     gallery: [
       {
         src: "/projetos/escola-celular.jpg",
-        alt: "Quatro telas no celular: o método, a régua de idades das turmas no tema escuro, a rotina do dia e a confirmação do agendamento",
+        alt: "Quatro telas no celular: o método, a régua de idades dos ambientes no tema escuro, a rotina do dia e a confirmação do agendamento",
       },
       {
         src: "/projetos/escola-turmas.jpg",
-        alt: "Seção de turmas no computador, com a régua de idades e as três turmas lado a lado",
+        alt: "Seção de turmas no computador, com a régua de idades e os quatro ambientes lado a lado: Materna, Nido, Infantile e Elementar",
       },
     ],
   },
